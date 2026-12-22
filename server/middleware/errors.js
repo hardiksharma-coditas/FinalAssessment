@@ -7,6 +7,24 @@ export class HttpError extends Error {
   }
 }
 
+export class ValidationError extends HttpError {
+  constructor(fields, message = 'Please fix the highlighted fields') {
+    super(400, message, fields);
+  }
+}
+
+export class UnauthorizedError extends HttpError {
+  constructor(message = 'Please log in') {
+    super(401, message);
+  }
+}
+
+export class ForbiddenError extends HttpError {
+  constructor(message) {
+    super(403, message);
+  }
+}
+
 export class NotFoundError extends HttpError {
   constructor(message = 'Not found') {
     super(404, message);

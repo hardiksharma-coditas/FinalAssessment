@@ -324,3 +324,118 @@ Now a real-file check: start the API, read services from it, restart it, and con
 Next is **T-003 (session and permissions on the server)**: logging in as a guest, `GET /api/me`, `GET /api/users`, the `X-User-Id` check that returns 401, and the permission rules that return 403.
 
 Shall I go on to T-003?
+
+
+## 🧑 User _(2026-12-22T10:31:42.125Z)_
+
+Yess begin with t 003
+
+
+## 🤖 Claude _(2026-12-22T10:31:44.573Z)_
+
+> 🔧 **Edit** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md
+
+> 🔧 **Edit** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md
+
+> 🔧 **Read** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\docs\specs\SPEC-002-guest-session-and-permissions.md
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md has been updated successfully. (file state is current in your cont…
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md has been updated successfully. (file state is current in your cont…
+
+> ↳ result: 1 # SPEC-002: Guest session, roles & permissions 2 3 _Covers: REQ-F-001, REQ-F-002, REQ-F-017, REQ-F-018, REQ-NF-005 · Milestone: M1 · Status: draft_ 4 5 ## Pur…
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\middleware\errors.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\permissions.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\middleware\session.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\validation.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\routes\session.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\routes\meta.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\app.js
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\middleware\errors.js has been updated successfully. (file state is c…
+
+> ↳ result: File created successfully at: c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\permissions.js (file state is current in your c…
+
+> ↳ result: File created successfully at: c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\middleware\session.js (file state is current in…
+
+> ↳ result: File created successfully at: c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\validation.js (file state is current in your co…
+
+> ↳ result: File created successfully at: c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\routes\session.js (file state is current in you…
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\routes\meta.js has been updated successfully. (file state is current…
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\server\app.js has been updated successfully. (file state is current in your…
+
+[tests/server/dataStore.test.js](tests/server/dataStore.test.js) calls `/api/services` without a user, so it has to change now. Reading its current version:
+
+> 🔧 **Grep** — api/services|import
+
+> ↳ result: 1:import fs from 'node:fs'; 2:import os from 'node:os'; 3:import path from 'node:path'; 4:import { afterEach, describe, expect, it, vi } from 'vitest'; 5:import…
+
+> 🔧 **PowerShell** — Send a seeded user id in the services tests
+
+> ↳ result: replaced: 2
+
+Now the helpers and the new tests:
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tests\server\helpers.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tests\server\permissions.test.js
+
+> 🔧 **Write** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tests\server\session.test.js
+
+> 🔧 **PowerShell** — Format, run tests, lint and format check
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tests\server\helpers.js has been updated successfully. (file state is curre…
+
+> ↳ result: File created successfully at: c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tests\server\permissions.test.js (file state is curren…
+
+> ↳ result: File created successfully at: c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tests\server\session.test.js (file state is current in…
+
+> ↳ result: ✓ |server| tests/server/permissions.test.js (13 tests) 13ms ✓ |server| tests/server/health.test.js (1 test) 100ms ✓ |server| tests/server/dataStore.test.js (7 t…
+
+All 45 tests pass, lint and format are clean. Marking T-003 done.
+
+> 🔧 **Edit** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md
+
+> 🔧 **Edit** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md
+
+> 🔧 **Edit** — c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md has been updated successfully. (file state is current in your cont…
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md has been updated successfully. (file state is current in your cont…
+
+> ↳ result: The file c:\Users\hardik.sharma_codita\Desktop\AI Practitioner 2026\Final Assessment\tasks.md has been updated successfully. (file state is current in your cont…
+
+**T-003 (session and permissions on the server) is done.** `npm test` passes all 45 tests in 5 files, and lint and format are clean.
+
+**What was built**
+- **Guest login** ([server/routes/session.js](server/routes/session.js)): `POST /api/session` takes a name and a role.
+  - If a user with that name (ignoring case and extra spaces) and role already exists, it returns that user with 200; otherwise it creates one and returns 201.
+  - The same name with a different role is a separate user (A-008).
+  - `GET /api/me` returns the current user.
+- **Login check** ([server/middleware/session.js](server/middleware/session.js)): every API request looks up the user from the `X-User-Id` header.
+  - Protected routes reject a missing, unknown or malformed id with 401 "Please log in".
+  - The check is attached to each protected route, so unknown routes still return 404 and the public status pages planned for T-011 will need no login.
+- **Permission rules** ([server/permissions.js](server/permissions.js)): pure functions that implement the SPEC-002 table.
+  - They also provide checks that stop a request with 403 and the spec's two messages: "Stakeholders have read-only access" and "Join the incident as a responder to make changes".
+  - The incident routes in T-006 to T-008 will use them.
+- **Input validation** ([server/validation.js](server/validation.js)): an empty name, a name over 50 characters or an unknown role returns 400 with an error for each field, so the login form can show them all at once.
+- **User list:** `GET /api/users` lists every known user, team members and guests, sorted by name. `GET /api/services` now requires a login.
+
+**Tests**
+- [tests/server/permissions.test.js](tests/server/permissions.test.js) has 13 tests covering every rule for IC, assigned and unassigned responders, Comms Lead (assigned or not) and Stakeholder. It also checks that a Stakeholder listed as a responder still can't edit.
+- [tests/server/session.test.js](tests/server/session.test.js) has 23 tests: login, reusing an existing user, same name with another role, 7 invalid-input cases, 5 cases that return 401, and the user list.
+- The test that sends a Stakeholder request to every write route and expects 403 stays in T-016, as planned, because those routes don't exist yet.
+
+Next in list order is **T-004 (client shell)**: the API helper, storing the user in the browser, the login page, the header with log out, and sending logged-out users to `/login`. T-005 and T-006 are also unblocked.
+
+Shall I go on with T-004?

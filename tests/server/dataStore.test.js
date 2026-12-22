@@ -13,7 +13,7 @@ describe('seed data', () => {
   it('REQ-F-003: a fresh DB has at least 5 services and GET /api/services returns them sorted', async () => {
     const { app, db } = makeTestApp();
 
-    const res = await request(app).get('/api/services');
+    const res = await request(app).get('/api/services').set('X-User-Id', '1');
 
     expect(res.status).toBe(200);
     expect(res.body.length).toBeGreaterThanOrEqual(5);
@@ -131,7 +131,7 @@ describe('error handling', () => {
     db.close(); // every query now throws
     const log = vi.spyOn(console, 'error').mockImplementation(() => {});
 
-    const res = await request(app).get('/api/services');
+    const res = await request(app).get('/api/services').set('X-User-Id', '1');
 
     expect(res.status).toBe(500);
     expect(res.body).toEqual({ error: 'Internal server error' });
