@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+coverage/
+conversations/
+docs/
+.claude/
+package-lock.json
+*.md
